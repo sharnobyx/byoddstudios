@@ -568,12 +568,12 @@ body::after{inset:0 !important;animation:none !important;mix-blend-mode:normal !
 @media(max-width:860px){.vs>video.svid{filter:grayscale(.6) brightness(.7)}.vs.open>video.svid{filter:grayscale(0) brightness(.8)}}
 
 /* ===== v11: animated wordmark, top left ===== */
-.brand.wm{--u:.138px;position:relative;isolation:isolate;overflow:hidden;gap:calc(153 * var(--u));padding:0 20px;flex:none;transition:box-shadow .3s,transform .35s cubic-bezier(.2,.8,.2,1)}
+.brand.wm{--u:.086px;position:relative;isolation:isolate;overflow:hidden;gap:calc(153 * var(--u));padding:0 17px;flex:none;transition:box-shadow .3s,transform .35s cubic-bezier(.2,.8,.2,1)}
 .wm::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:var(--red);clip-path:circle(0 at 0 50%);transition:clip-path .65s cubic-bezier(.7,0,.2,1)}
 .wm .w{display:flex}
 .wm i{display:block;overflow:hidden;width:calc(var(--w) * var(--u));height:calc(76 * var(--u));margin-left:calc(var(--g) * var(--u))}
 .wm b{display:block;transition:transform .55s cubic-bezier(.7,0,.2,1);transition-delay:calc(var(--n) * 32ms)}
-.wm svg{display:block;width:100%;height:calc(76 * var(--u));fill:none;stroke:currentColor;stroke-width:9;overflow:visible}
+.wm svg{display:block;width:100%;height:calc(76 * var(--u));fill:none;stroke:currentColor;stroke-width:11.5;overflow:visible}
 .wm.intro b{animation:wm-roll .8s cubic-bezier(.7,0,.2,1) backwards;animation-delay:calc(.5s + var(--n) * 60ms)}
 @keyframes wm-roll{from{transform:translateY(0)}to{transform:translateY(-50%)}}
 /* the incoming copy is always light, so letters never vanish while the red sweeps in */
@@ -587,11 +587,11 @@ body::after{inset:0 !important;animation:none !important;mix-blend-mode:normal !
   .wm:hover b{transform:translateY(-50%)}
 }
 @media(max-width:760px){
-  .brand.wm{--u:.117px;flex-direction:column;justify-content:center;gap:5px;padding:0 15px}
-  .wm .w1{justify-content:space-between;width:calc(862 * var(--u))}
-  .wm .w1 i{margin-left:0}
+  /* phones: just ODD */
+  .brand.wm{--u:.115px;padding:0 17px;gap:0}
+  .wm .w2{display:none}
+  .wm svg{stroke-width:11}
 }
-@media(max-width:359px){.brand.wm{--u:.098px;padding:0 12px}}
 @media(prefers-reduced-motion:reduce){.wm,.wm::before,.wm b{transition:none !important;animation:none !important}}
 </style>
 </head>
